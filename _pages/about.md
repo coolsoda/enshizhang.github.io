@@ -9,9 +9,9 @@ redirect_from:
 ---
 
 # Bio
-<small>Last updated: 09/24/2026</small>
+<small>Last updated: 11/27/2026</small>
 
-I am a final-year Ph.D. candidate at [Florida International University](https://www.fiu.edu/), where I am advised by  Professor [Christian Poellabauer](https://users.cs.fiu.edu/~cpoellab/). My research interests include machine learning, natural language processing, and speech processing, particularly in how these fields can be applied to healthcare applications.
+I am a Ph.D. candidate in Computer Science at [Florida International University](https://www.fiu.edu/), advised by  Professor [Christian Poellabauer](https://users.cs.fiu.edu/~cpoellab/). I have successfully defended my dissertation and will graduate in December 2026. My research interests include machine learning, natural language processing, and speech processing, with a particular focus on their applications in healthcare.
 
 Before joining FIU in the fall of 2021, I earned my B.S. degree in Mathematics from the University of Kansas in 2017 and my M.S. degree in Business Administration from La Salle University in Pennsylvania in 2018. Following my studies, I worked as a financial analyst for various companies until 2021.
 
